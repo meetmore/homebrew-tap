@@ -10,7 +10,9 @@ cask "appy" do
 
   livecheck do
     url "https://capy.2qs.xyz/appy-appcast.xml"
-    strategy :sparkle, &:short_version
+    strategy :sparkle do |items|
+      items.map(&:short_version)
+    end
   end
 
   auto_updates true
