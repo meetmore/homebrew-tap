@@ -1,6 +1,6 @@
 cask "appy" do
-  version "2.10.0"
-  sha256 "119ad5bfc1e6a4d2e231c1403147af7ac74d42a16366c55df3ebbf76d11f5a1d"
+  version "2.10.1"
+  sha256 "1fbee14a3b6d07a38e355319b8457928bf87d0f86de6720903714387c327b602"
 
   url "https://capy.2qs.xyz/Appy-#{version}.dmg",
       verified: "capy.2qs.xyz/"
